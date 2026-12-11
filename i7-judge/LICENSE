@@ -1,4 +1,4 @@
-i7-judge (i7q.f16w.onnx, i7_ref.json) — Copyright (c) 2026 Mushaf Al-Tilawa
+i7-judge (i7q.f16w.onnx, i7qe.f16w.onnx, errhead.*, i7_ref*.json) — Copyright (c) 2026 Mushaf Al-Tilawa
 
 Licensed under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0).
 You may share and adapt these files for non-commercial purposes, with attribution.

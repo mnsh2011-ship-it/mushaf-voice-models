@@ -5,6 +5,8 @@
   phoneme script) — and `qal` — probability that a qalqala letter is released (from a small qalqala branch).
 - `i7_ref.json` (4 MB): per-ayah reference for Hafs (phoneme ids, tajweed class of each phoneme, word index),
   built with obadx/quran-transcript (MIT) and the app's own tajweed rules.
+- `i7_ref_warsh.json`, `i7_ref_qalun.json` (4 MB each): the same reference for the Warsh and Qaloun readings, built
+  from the app's own Warsh/Qaloun tajweed data (Qaloun's separated madd kept at its shortest valid length, two counts).
 - `i7qe.f16w.onnx` (53 MB): the same model (identical `logp` and `qal`) with two more outputs for letter / vowel
   mistakes: `hx` (last block's hidden states) and `hb` (a small error branch: its own copy of the last two blocks).
 - `errhead.onnx` (1.4 MB) + `errhead.json`: two per-phoneme mistake heads and their word-level calibration
